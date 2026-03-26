@@ -1,5 +1,8 @@
 @import "tailwindcss";
 
+@import 'material-symbols';
+
+
 @theme {
   --color-on-tertiary-container: #ffffff;
   --color-inverse-on-surface: #f1f1f0;
@@ -72,4 +75,25 @@
 .neubrutalism-btn-active:active {
   transform: translate(2px, 2px);
   box-shadow: 2px 2px 0px 0px rgba(0, 0, 0, 1);
+}
+
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+.neo-shadow {
+  box-shadow: 4px 4px 0px 0px rgba(0, 0, 0, 1);
+}
+
+.neo-shadow-lg {
+  box-shadow: 8px 8px 0px 0px rgba(0, 0, 0, 1);
+}
+
+.neo-shadow-active {
+  box-shadow: 2px 2px 0px 0px rgba(0, 0, 0, 1);
+  transform: translate(2px, 2px);
+}
+
+.steel-gradient {
+  background: linear-gradient(180deg, #000000 0%, #3b3b3b 100%);
 }

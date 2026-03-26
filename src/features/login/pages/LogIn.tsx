@@ -34,7 +34,7 @@ export default function LogIn() {
                             </div>
                         </div>
                         <div className="mt-10">
-                            <Button val="Conectar Servidor" />
+                            <Button  val={"Conectar Servidor"} />
                         </div>
                         <div className="mt-8">
                             <a className="font-label uppercase text-[10px] font-bold text-outline hover:text-primary transition-colors flex items-center justify-center gap-2"
